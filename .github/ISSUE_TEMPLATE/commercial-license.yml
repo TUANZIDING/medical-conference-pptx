@@ -1,0 +1,54 @@
+name: Commercial license inquiry
+description: Request a private commercial licensing discussion
+title: "[Commercial License] "
+labels:
+  - commercial-license
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include patient data, confidential business information, credentials, or unpublished research material. This issue is public.
+  - type: input
+    id: organization
+    attributes:
+      label: Organization type
+      description: For example hospital, university, consultancy, software company, or pharmaceutical company.
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Country or region
+    validations:
+      required: true
+  - type: textarea
+    id: intended_use
+    attributes:
+      label: Intended commercial use
+      description: Describe the product, service, internal workflow, or customer delivery at a non-confidential level.
+    validations:
+      required: true
+  - type: dropdown
+    id: distribution
+    attributes:
+      label: Distribution model
+      options:
+        - Internal production use
+        - Paid consulting or presentation delivery
+        - SaaS or hosted service
+        - Redistribution or white-label product
+        - Commercial training or support
+        - Not yet decided
+    validations:
+      required: true
+  - type: input
+    id: scale
+    attributes:
+      label: Expected users or deployments
+  - type: input
+    id: contact
+    attributes:
+      label: Preferred private contact method
+      description: Do not publish a private credential or sensitive account identifier.
+    validations:
+      required: true
