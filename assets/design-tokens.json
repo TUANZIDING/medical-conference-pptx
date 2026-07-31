@@ -1,0 +1,39 @@
+{
+  "name": "medical-conference-nature-medicine-inspired",
+  "slide": {
+    "ratio": "16:9",
+    "width": 1280,
+    "height": 720,
+    "safeMargin": { "left": 48, "right": 48, "top": 24, "bottom": 32 },
+    "headerHeight": 112,
+    "footerHeight": 32
+  },
+  "colors": {
+    "background": "#FFFFFF",
+    "paleBlue": "#F3F8FB",
+    "deepNavy": "#0B3F63",
+    "cyan": "#12A9BF",
+    "riskOrange": "#E85B35",
+    "protectGreen": "#3B9B70",
+    "body": "#263746",
+    "muted": "#6F8290",
+    "divider": "#C9DAE4"
+  },
+  "typography": {
+    "primary": "Hiragino Sans GB",
+    "fallbacks": ["Microsoft YaHei", "Arial"],
+    "deckTitlePt": 54,
+    "slideTitlePt": 44,
+    "subtitlePt": 22,
+    "coreStatementPt": 26,
+    "bodyPt": 20,
+    "labelPt": 18,
+    "citationPt": 12
+  },
+  "image": {
+    "cornerRadius": 12,
+    "captionBandMinHeight": 48,
+    "preserveAspectRatio": true,
+    "textFree": true
+  }
+}

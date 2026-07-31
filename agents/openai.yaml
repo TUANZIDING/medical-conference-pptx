@@ -1,0 +1,4 @@
+interface:
+  display_name: "Medical Conference PPTX"
+  short_description: "医学会议PPT的视觉审查、可编辑重建与交付质量验证工具"
+  default_prompt: "Use $medical-conference-pptx to audit and rebuild this medical presentation as an editable conference-ready deck."
