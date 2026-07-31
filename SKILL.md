@@ -88,6 +88,7 @@ Default to the medical-conference system in [references/design-system.md](refere
 - When source visuals contain baked text, use the source only as a composition reference and create a text-free equivalent; reconstruct the labels as editable PowerPoint text.
 - Do not alter diagnostic findings, laterality, anatomy, chart values, or image meaning.
 - Do not generate realistic patient-identifying imagery from clinical photographs.
+- Treat animated GIFs as independent media. Do not place an animated image over a duplicate full-slide still unless the layering is intentional, documented, and visually verified in slideshow mode.
 - Record visual provenance in speaker notes and the temporary source ledger.
 
 ### 6. Build editable slides
@@ -98,6 +99,7 @@ Default to the medical-conference system in [references/design-system.md](refere
 - Create connectors before nodes in simple mechanisms so arrows remain behind labels.
 - Add a `[Sources]` block to speaker notes for non-trivial claims and external assets.
 - Preserve the source deck; export a new file unless the user explicitly requests in-place editing.
+- Use fonts available in the delivery environment. If Chinese glyphs render as boxes, replace the font with a compatible editable font; never rasterize the text as a workaround.
 
 ### 7. Apply the editability gate
 
@@ -110,6 +112,8 @@ Reject a slide as unfinished when any condition is true:
 - the title wraps unexpectedly;
 - a reference is missing, changed, or unreadable;
 - a research mechanism is presented as established treatment.
+- an animated image unintentionally duplicates or hides a background visual;
+- Chinese or scientific glyphs render as missing-character boxes.
 
 ### 8. Validate before delivery
 

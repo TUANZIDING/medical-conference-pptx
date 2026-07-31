@@ -29,6 +29,8 @@
 - [ ] Body text remains readable in a conference room.
 - [ ] Page markers and citation footers are consistent.
 - [ ] Icon and illustration styles are coherent.
+- [ ] Animated GIFs do not duplicate, hide, or conflict with a background image.
+- [ ] Chinese characters, Greek letters, superscripts, and scientific symbols render without missing-glyph boxes.
 
 ## Delivery QA
 
@@ -38,3 +40,4 @@
 - [ ] MarkItDown extraction was compared with source facts and references.
 - [ ] `scripts/audit_editability.py` warnings were reviewed.
 - [ ] The final file opens successfully and contains the expected slide count.
+- [ ] Slides containing animation were checked in slideshow mode, not only as static renders.
